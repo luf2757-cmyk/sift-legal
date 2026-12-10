@@ -1,0 +1,16 @@
+:root { color-scheme: light; }
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 2rem 1.25rem 4rem;
+  font: 1.05rem/1.6 "Iowan Old Style", Palatino, "Songti SC", serif;
+  color: #1c1915;
+  background: #f4f1ea;
+}
+nav { display: flex; gap: 1rem; font-family: -apple-system, "PingFang SC", sans-serif; font-size: 0.95rem; }
+a { color: #0f6e6b; }
+h1, h2 { font-weight: 600; line-height: 1.25; }
+h1 { font-size: 2rem; }
+h2 { margin-top: 2rem; font-size: 1.35rem; }
+ul { padding-left: 1.2rem; }
+.note { padding: 0.8rem 1rem; background: #fff; border-radius: 12px; }

@@ -34,7 +34,7 @@
   <p>These values are stored in UserDefaults on your iPhone. Uninstalling Larkkeep removes them. A weekly reminder, if you allow notifications, is scheduled by iOS on the device.</p>
 
   <h2>Product events</h2>
-  <p>Larkkeep sends product events to PostHog, such as onboarding finished, photo permission result, scan finished, paywall shown, purchase started, and a rating request. These events include counts, sizes, and product identifiers. They do not include photos, videos, file names, screenshot text, or your Apple ID. The events are not used for advertising and are not used to track you across other companies’ apps or websites. The privacy label lists Product Interaction for analytics.</p>
+  <p>Larkkeep sends product events to PostHog, such as onboarding finished, photo permission result, scan finished, paywall shown, purchase started, and a rating request. These events include counts, sizes, and product identifiers. PostHog also stores an anonymous identifier so those events can be grouped. They do not include photos, videos, file names, screenshot text, or your Apple ID. The events are not used for advertising and are not used to track you across other companies’ apps or websites. The privacy label lists Product Interaction and Device ID for analytics. The identifier is not linked to your identity.</p>
 
   <h2>Purchases</h2>
   <p>Larkkeep Plus is sold by Apple. Larkkeep receives the subscription or lifetime entitlement from StoreKit so it can remove the weekly limit. Larkkeep does not receive your name, Apple ID, or payment card.</p>
@@ -54,7 +54,7 @@
   <p>在你授权后，Larkkeep 会在这台 iPhone 上读取相册中的照片和视频（不包括“隐藏”相册），用来找出重复、相似、模糊、截图和大视频。缩略图只在设备上解码。如果原图在 iCloud，系统可能会把它下载到你的 iPhone 以便测量；这次传输发生在你的设备和你的 iCloud 之间。Larkkeep 没有存放照片的服务器，不会上传照片、视频，也不会上传从截图里识别出的文字。</p>
   <p>你确认删除后，Larkkeep 会请 iOS 把这些项目移到“最近删除”。它们会在“照片”里保留 30 天。Larkkeep 不能永久抹掉它们。</p>
   <p>设备上保存这些项：是否看过介绍、本周已用的免费删除次数、连续整理周数，以及是否已经请求过评分或安排过每周提醒。它们存在本机的 UserDefaults 里，卸载 App 后即消失。若你允许通知，每周提醒由 iOS 在本机安排。</p>
-  <p>Larkkeep 会向 PostHog 发送产品事件，例如完成介绍、照片权限结果、扫描完成、付费墙出现、开始购买、请求评分。这些事件包含次数、大小和商品编号，不包含照片、视频、文件名、截图文字或 Apple ID。这些事件不用于广告，也不用于跨其他公司的 App 或网站追踪你。隐私标签将“产品交互”列为分析用途。</p>
+  <p>Larkkeep 会向 PostHog 发送产品事件，例如完成介绍、照片权限结果、扫描完成、付费墙出现、开始购买、请求评分。这些事件包含次数、大小和商品编号。PostHog 还会保存一个匿名标识，用来把这些事件归在一起。这些内容不包含照片、视频、文件名、截图文字或 Apple ID。这些事件不用于广告，也不用于跨其他公司的 App 或网站追踪你。隐私标签将“产品交互”和“设备 ID”列为分析用途，且不关联到你的身份。</p>
   <p>Larkkeep Plus 由 Apple 销售。Larkkeep 只从 StoreKit 得知订阅或终身权益是否有效，用来取消每周上限。Larkkeep 收不到你的姓名、Apple ID 或支付卡信息。</p>
   <p>Larkkeep 没有账号、广告或追踪。Larkkeep 不出售个人信息。Larkkeep 不面向 13 岁以下儿童，也不会故意收集他们的个人信息。</p>
   <p>如果本政策有改动，上面的日期会更新，新文本发布在这个网址。</p>
